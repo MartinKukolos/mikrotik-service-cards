@@ -1,0 +1,51 @@
+{
+  "name": "mikrotik-service-cards",
+  "version": "0.1.0",
+  "description": "Generate Markdown service cards from Mikrotik RouterOS REST API data.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "mikrotik-service-cards": "./src/index.js",
+    "mikrotik-service-cards-credentials": "./scripts/generateUser.js"
+  },
+  "scripts": {
+    "docs": "node src/index.js",
+    "credentials": "node scripts/generateUser.js"
+  },
+  "keywords": [
+    "mikrotik",
+    "routeros",
+    "documentation",
+    "cli"
+  ],
+  "author": "Martin Kukolos",
+  "license": "MIT",
+  "files": [
+    "src",
+    "scripts",
+    "template.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MartinKukolos/mikrotik-service-cards.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MartinKukolos/mikrotik-service-cards/issues"
+  },
+  "homepage": "https://github.com/MartinKukolos/mikrotik-service-cards#readme",
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "axios": "^1.6.8",
+    "dotenv": "^16.4.5",
+    "handlebars": "^4.7.8",
+    "js-yaml": "^4.1.0",
+    "yargs": "^17.7.2"
+  }
+}

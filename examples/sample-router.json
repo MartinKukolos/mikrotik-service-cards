@@ -1,0 +1,7 @@
+{
+  "routerUrl": "https://192.0.2.1",
+  "username": "readonly",
+  "password": "example-password",
+  "location": "Lab",
+  "purpose": "QA"
+}
